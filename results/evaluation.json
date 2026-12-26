@@ -1,0 +1,789 @@
+{
+  "generated_at_utc": "2026-12-26T12:05:17Z",
+  "checkpoint": "checkpoints/foveamap_nuscenes.pt",
+  "params": 177193,
+  "environment": {
+    "python": "3.12.5",
+    "torch": "2.16.0+cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "threads": 4
+  },
+  "seconds": 4.69,
+  "class_names": [
+    "Drivable surface",
+    "Sidewalk / flat",
+    "Terrain",
+    "Vegetation",
+    "Manmade / static",
+    "Barrier / cone",
+    "Vehicle",
+    "Person"
+  ],
+  "summary": {
+    "frames": 81,
+    "points": 2112730,
+    "valid_points": 2092100,
+    "accuracy": 0.7634,
+    "point_miou": 0.4059,
+    "iou_by_class": {
+      "Drivable surface": 0.8399,
+      "Sidewalk / flat": 0.3065,
+      "Terrain": 0.478,
+      "Vegetation": 0.4754,
+      "Manmade / static": 0.5638,
+      "Barrier / cone": 0.0002,
+      "Vehicle": 0.5688,
+      "Person": 0.0144
+    },
+    "moving_iou": 0.111,
+    "point_miou_by_band": [
+      0.3994,
+      0.3617,
+      0.2398,
+      0.1353
+    ],
+    "points_by_band": [
+      1128841,
+      636492,
+      251581,
+      74990
+    ],
+    "band_labels": [
+      "0-10 m",
+      "10-25 m",
+      "25-50 m",
+      "50-100 m"
+    ]
+  },
+  "per_frame": [
+    {
+      "points": 20592,
+      "valid_points": 20311,
+      "accuracy": 0.7283245531977746,
+      "miou": 0.19084926899676885,
+      "moving_iou": 0.012059369202226345,
+      "pred_moving": 882,
+      "true_moving": 209
+    },
+    {
+      "points": 20713,
+      "valid_points": 20436,
+      "accuracy": 0.7598355842630652,
+      "miou": 0.20497094477514033,
+      "moving_iou": 0.02059308072487644,
+      "pred_moving": 979,
+      "true_moving": 260
+    },
+    {
+      "points": 21078,
+      "valid_points": 20800,
+      "accuracy": 0.7115384615384616,
+      "miou": 0.19593125614966544,
+      "moving_iou": 0.026954177897574125,
+      "pred_moving": 894,
+      "true_moving": 249
+    },
+    {
+      "points": 21907,
+      "valid_points": 21633,
+      "accuracy": 0.6959737438173161,
+      "miou": 0.20820262864267058,
+      "moving_iou": 0.05741626794258373,
+      "pred_moving": 564,
+      "true_moving": 320
+    },
+    {
+      "points": 22241,
+      "valid_points": 21933,
+      "accuracy": 0.7613641544704327,
+      "miou": 0.2659522433719351,
+      "moving_iou": 0.14767932489451477,
+      "pred_moving": 436,
+      "true_moving": 380
+    },
+    {
+      "points": 22591,
+      "valid_points": 22293,
+      "accuracy": 0.809357197326515,
+      "miou": 0.3341506635202776,
+      "moving_iou": 0.25615050651230103,
+      "pred_moving": 893,
+      "true_moving": 843
+    },
+    {
+      "points": 23451,
+      "valid_points": 23140,
+      "accuracy": 0.8162921348314607,
+      "miou": 0.36207966300128214,
+      "moving_iou": 0.3522149600580973,
+      "pred_moving": 755,
+      "true_moving": 1107
+    },
+    {
+      "points": 24741,
+      "valid_points": 24446,
+      "accuracy": 0.7831956148245112,
+      "miou": 0.3261768169272266,
+      "moving_iou": 0.35728542914171657,
+      "pred_moving": 595,
+      "true_moving": 765
+    },
+    {
+      "points": 25388,
+      "valid_points": 25091,
+      "accuracy": 0.8288629389023953,
+      "miou": 0.3807567161307269,
+      "moving_iou": 0.5541810984661059,
+      "pred_moving": 1441,
+      "true_moving": 1700
+    },
+    {
+      "points": 26066,
+      "valid_points": 25744,
+      "accuracy": 0.8061684275947794,
+      "miou": 0.3506456522884173,
+      "moving_iou": 0.41094941094941095,
+      "pred_moving": 953,
+      "true_moving": 1083
+    },
+    {
+      "points": 26360,
+      "valid_points": 26061,
+      "accuracy": 0.8022715935689344,
+      "miou": 0.3316089517843358,
+      "moving_iou": 0.18565400843881857,
+      "pred_moving": 674,
+      "true_moving": 450
+    },
+    {
+      "points": 26601,
+      "valid_points": 26333,
+      "accuracy": 0.8245927163634983,
+      "miou": 0.3485947293053729,
+      "moving_iou": 0.11733046286329386,
+      "pred_moving": 688,
+      "true_moving": 350
+    },
+    {
+      "points": 26849,
+      "valid_points": 26616,
+      "accuracy": 0.8574917342951608,
+      "miou": 0.38970656027374806,
+      "moving_iou": 0.0981169474727453,
+      "pred_moving": 798,
+      "true_moving": 310
+    },
+    {
+      "points": 26989,
+      "valid_points": 26792,
+      "accuracy": 0.8545834577485817,
+      "miou": 0.38722728732603307,
+      "moving_iou": 0.0989433237271854,
+      "pred_moving": 817,
+      "true_moving": 327
+    },
+    {
+      "points": 27049,
+      "valid_points": 26873,
+      "accuracy": 0.8413277267145463,
+      "miou": 0.38442836796584406,
+      "moving_iou": 0.16807610993657504,
+      "pred_moving": 717,
+      "true_moving": 388
+    },
+    {
+      "points": 27014,
+      "valid_points": 26851,
+      "accuracy": 0.8340099065211724,
+      "miou": 0.38018454492077813,
+      "moving_iou": 0.2085828343313373,
+      "pred_moving": 779,
+      "true_moving": 432
+    },
+    {
+      "points": 27129,
+      "valid_points": 26957,
+      "accuracy": 0.8362577438142227,
+      "miou": 0.3846529506423351,
+      "moving_iou": 0.18604651162790697,
+      "pred_moving": 817,
+      "true_moving": 407
+    },
+    {
+      "points": 27083,
+      "valid_points": 26908,
+      "accuracy": 0.8305336702839304,
+      "miou": 0.37940839295896067,
+      "moving_iou": 0.17717717717717718,
+      "pred_moving": 797,
+      "true_moving": 379
+    },
+    {
+      "points": 27150,
+      "valid_points": 26969,
+      "accuracy": 0.8288034409878008,
+      "miou": 0.3842526864354805,
+      "moving_iou": 0.19205909510618652,
+      "pred_moving": 880,
+      "true_moving": 411
+    },
+    {
+      "points": 27226,
+      "valid_points": 27041,
+      "accuracy": 0.8112495839650901,
+      "miou": 0.3659118698180396,
+      "moving_iou": 0.1842843779232928,
+      "pred_moving": 870,
+      "true_moving": 396
+    },
+    {
+      "points": 27211,
+      "valid_points": 27034,
+      "accuracy": 0.819930457941851,
+      "miou": 0.36965511263469397,
+      "moving_iou": 0.15195246179966043,
+      "pred_moving": 952,
+      "true_moving": 405
+    },
+    {
+      "points": 27134,
+      "valid_points": 26967,
+      "accuracy": 0.817851448066155,
+      "miou": 0.3618029484996685,
+      "moving_iou": 0.1561822125813449,
+      "pred_moving": 1128,
+      "true_moving": 471
+    },
+    {
+      "points": 26942,
+      "valid_points": 26751,
+      "accuracy": 0.8348472954282082,
+      "miou": 0.3684200897816521,
+      "moving_iou": 0.13478012564249,
+      "pred_moving": 1535,
+      "true_moving": 452
+    },
+    {
+      "points": 26684,
+      "valid_points": 26502,
+      "accuracy": 0.8226548939702664,
+      "miou": 0.36084937667064476,
+      "moving_iou": 0.13760683760683762,
+      "pred_moving": 2101,
+      "true_moving": 561
+    },
+    {
+      "points": 26588,
+      "valid_points": 26416,
+      "accuracy": 0.8286265899454875,
+      "miou": 0.3735816558364723,
+      "moving_iou": 0.1495028409090909,
+      "pred_moving": 2604,
+      "true_moving": 633
+    },
+    {
+      "points": 26546,
+      "valid_points": 26360,
+      "accuracy": 0.8224203338391503,
+      "miou": 0.3718004416481082,
+      "moving_iou": 0.25633051976899157,
+      "pred_moving": 2084,
+      "true_moving": 744
+    },
+    {
+      "points": 26532,
+      "valid_points": 26341,
+      "accuracy": 0.8255571162826013,
+      "miou": 0.37938624602002835,
+      "moving_iou": 0.3815987933634992,
+      "pred_moving": 1779,
+      "true_moving": 969
+    },
+    {
+      "points": 26358,
+      "valid_points": 26157,
+      "accuracy": 0.8295293802806132,
+      "miou": 0.3893755658908796,
+      "moving_iou": 0.4467336683417085,
+      "pred_moving": 1699,
+      "true_moving": 1180
+    },
+    {
+      "points": 26378,
+      "valid_points": 26156,
+      "accuracy": 0.8295610949686496,
+      "miou": 0.3831615269900169,
+      "moving_iou": 0.38448660714285715,
+      "pred_moving": 1546,
+      "true_moving": 935
+    },
+    {
+      "points": 26440,
+      "valid_points": 26220,
+      "accuracy": 0.7999237223493516,
+      "miou": 0.3568894873075116,
+      "moving_iou": 0.22395833333333334,
+      "pred_moving": 1213,
+      "true_moving": 432
+    },
+    {
+      "points": 26574,
+      "valid_points": 26343,
+      "accuracy": 0.8083741411380633,
+      "miou": 0.373131554427683,
+      "moving_iou": 0.12699747687132043,
+      "pred_moving": 1081,
+      "true_moving": 259
+    },
+    {
+      "points": 26587,
+      "valid_points": 26356,
+      "accuracy": 0.8110107755349826,
+      "miou": 0.3713728620860487,
+      "moving_iou": 0.07630878438331855,
+      "pred_moving": 1029,
+      "true_moving": 184
+    },
+    {
+      "points": 26449,
+      "valid_points": 26190,
+      "accuracy": 0.8133256968308514,
+      "miou": 0.36204178188260094,
+      "moving_iou": 0.05485232067510549,
+      "pred_moving": 1084,
+      "true_moving": 166
+    },
+    {
+      "points": 26502,
+      "valid_points": 26234,
+      "accuracy": 0.8225966303270565,
+      "miou": 0.36682442940363846,
+      "moving_iou": 0.04326328800988875,
+      "pred_moving": 1543,
+      "true_moving": 145
+    },
+    {
+      "points": 26264,
+      "valid_points": 25982,
+      "accuracy": 0.8336925563851898,
+      "miou": 0.35885721829113926,
+      "moving_iou": 0.02990897269180754,
+      "pred_moving": 2179,
+      "true_moving": 197
+    },
+    {
+      "points": 25945,
+      "valid_points": 25663,
+      "accuracy": 0.8603436854615595,
+      "miou": 0.37268213084256474,
+      "moving_iou": 0.01693290734824281,
+      "pred_moving": 3005,
+      "true_moving": 178
+    },
+    {
+      "points": 26007,
+      "valid_points": 25720,
+      "accuracy": 0.8568429237947123,
+      "miou": 0.3699093517895788,
+      "moving_iou": 0.004976671850699844,
+      "pred_moving": 3135,
+      "true_moving": 96
+    },
+    {
+      "points": 25881,
+      "valid_points": 25592,
+      "accuracy": 0.8714442013129103,
+      "miou": 0.3905251382210688,
+      "moving_iou": 0.026690931149529876,
+      "pred_moving": 3232,
+      "true_moving": 153
+    },
+    {
+      "points": 25933,
+      "valid_points": 25644,
+      "accuracy": 0.8449929808142256,
+      "miou": 0.38293125532359396,
+      "moving_iou": 0.13420289855072465,
+      "pred_moving": 3298,
+      "true_moving": 615
+    },
+    {
+      "points": 25898,
+      "valid_points": 25609,
+      "accuracy": 0.818423210590027,
+      "miou": 0.34891967213056285,
+      "moving_iou": 0.11693548387096774,
+      "pred_moving": 3367,
+      "true_moving": 1896
+    },
+    {
+      "points": 27907,
+      "valid_points": 27645,
+      "accuracy": 0.6527762705733405,
+      "miou": 0.3748179977853657,
+      "moving_iou": 0.19253208868144692,
+      "pred_moving": 718,
+      "true_moving": 304
+    },
+    {
+      "points": 27974,
+      "valid_points": 27719,
+      "accuracy": 0.6414012049496736,
+      "miou": 0.36806458324612734,
+      "moving_iou": 0.22838847385272146,
+      "pred_moving": 833,
+      "true_moving": 318
+    },
+    {
+      "points": 27869,
+      "valid_points": 27611,
+      "accuracy": 0.6287349244866176,
+      "miou": 0.3649627109421605,
+      "moving_iou": 0.2249718785151856,
+      "pred_moving": 718,
+      "true_moving": 371
+    },
+    {
+      "points": 28008,
+      "valid_points": 27755,
+      "accuracy": 0.6231669969374888,
+      "miou": 0.35825440376129386,
+      "moving_iou": 0.2424969987995198,
+      "pred_moving": 618,
+      "true_moving": 417
+    },
+    {
+      "points": 27611,
+      "valid_points": 27342,
+      "accuracy": 0.6488918147904323,
+      "miou": 0.3343909878170739,
+      "moving_iou": 0.31019522776572667,
+      "pred_moving": 730,
+      "true_moving": 478
+    },
+    {
+      "points": 27607,
+      "valid_points": 27327,
+      "accuracy": 0.6749734694624364,
+      "miou": 0.35661534996868227,
+      "moving_iou": 0.2836734693877551,
+      "pred_moving": 752,
+      "true_moving": 506
+    },
+    {
+      "points": 27478,
+      "valid_points": 27202,
+      "accuracy": 0.7018233953385781,
+      "miou": 0.37889107748611595,
+      "moving_iou": 0.368,
+      "pred_moving": 775,
+      "true_moving": 593
+    },
+    {
+      "points": 27256,
+      "valid_points": 26954,
+      "accuracy": 0.7180752392965793,
+      "miou": 0.3949186096480497,
+      "moving_iou": 0.33622350674373797,
+      "pred_moving": 789,
+      "true_moving": 598
+    },
+    {
+      "points": 27191,
+      "valid_points": 26905,
+      "accuracy": 0.7352908381341758,
+      "miou": 0.41723561530955733,
+      "moving_iou": 0.32077205882352944,
+      "pred_moving": 819,
+      "true_moving": 618
+    },
+    {
+      "points": 27285,
+      "valid_points": 26967,
+      "accuracy": 0.7285200430155375,
+      "miou": 0.41664014238385033,
+      "moving_iou": 0.31353456669912366,
+      "pred_moving": 679,
+      "true_moving": 670
+    },
+    {
+      "points": 27153,
+      "valid_points": 26858,
+      "accuracy": 0.7080944225184302,
+      "miou": 0.3964236264253661,
+      "moving_iou": 0.26881720430107525,
+      "pred_moving": 745,
+      "true_moving": 671
+    },
+    {
+      "points": 27032,
+      "valid_points": 26748,
+      "accuracy": 0.6986316733961417,
+      "miou": 0.3893295999642958,
+      "moving_iou": 0.19846678023850084,
+      "pred_moving": 778,
+      "true_moving": 629
+    },
+    {
+      "points": 26806,
+      "valid_points": 26520,
+      "accuracy": 0.6970211161387632,
+      "miou": 0.38348602646489915,
+      "moving_iou": 0.1724415793714746,
+      "pred_moving": 891,
+      "true_moving": 564
+    },
+    {
+      "points": 26771,
+      "valid_points": 26506,
+      "accuracy": 0.6901833547121407,
+      "miou": 0.37318324040260664,
+      "moving_iou": 0.1913499344692005,
+      "pred_moving": 1242,
+      "true_moving": 576
+    },
+    {
+      "points": 26478,
+      "valid_points": 26204,
+      "accuracy": 0.6992825522820943,
+      "miou": 0.36140243622701285,
+      "moving_iou": 0.22206896551724137,
+      "pred_moving": 1249,
+      "true_moving": 523
+    },
+    {
+      "points": 26367,
+      "valid_points": 26107,
+      "accuracy": 0.7249013674493431,
+      "miou": 0.3804530209651391,
+      "moving_iou": 0.19182597231377718,
+      "pred_moving": 1310,
+      "true_moving": 498
+    },
+    {
+      "points": 26123,
+      "valid_points": 25861,
+      "accuracy": 0.75696995475813,
+      "miou": 0.40082736361294335,
+      "moving_iou": 0.13645833333333332,
+      "pred_moving": 1735,
+      "true_moving": 447
+    },
+    {
+      "points": 25650,
+      "valid_points": 25397,
+      "accuracy": 0.7311493483482301,
+      "miou": 0.3749579706152661,
+      "moving_iou": 0.10744920993227991,
+      "pred_moving": 2047,
+      "true_moving": 406
+    },
+    {
+      "points": 25170,
+      "valid_points": 24905,
+      "accuracy": 0.7048383858662919,
+      "miou": 0.3355056931719773,
+      "moving_iou": 0.08819926500612495,
+      "pred_moving": 2325,
+      "true_moving": 340
+    },
+    {
+      "points": 25019,
+      "valid_points": 24751,
+      "accuracy": 0.7016686194497193,
+      "miou": 0.31684878973734587,
+      "moving_iou": 0.06809770540340489,
+      "pred_moving": 2560,
+      "true_moving": 326
+    },
+    {
+      "points": 24864,
+      "valid_points": 24605,
+      "accuracy": 0.7370453159926844,
+      "miou": 0.3430351185358236,
+      "moving_iou": 0.0818688384054865,
+      "pred_moving": 2223,
+      "true_moving": 301
+    },
+    {
+      "points": 25055,
+      "valid_points": 24791,
+      "accuracy": 0.7424871929329192,
+      "miou": 0.3589999885583389,
+      "moving_iou": 0.002909796314258002,
+      "pred_moving": 2862,
+      "true_moving": 240
+    },
+    {
+      "points": 25054,
+      "valid_points": 24791,
+      "accuracy": 0.7167923843330241,
+      "miou": 0.3354659947271218,
+      "moving_iou": 0.0,
+      "pred_moving": 3082,
+      "true_moving": 243
+    },
+    {
+      "points": 25574,
+      "valid_points": 25309,
+      "accuracy": 0.745742621201944,
+      "miou": 0.3567453862396348,
+      "moving_iou": 0.0005544774050457444,
+      "pred_moving": 3414,
+      "true_moving": 195
+    },
+    {
+      "points": 25624,
+      "valid_points": 25354,
+      "accuracy": 0.7602350713891299,
+      "miou": 0.3727058733897468,
+      "moving_iou": 0.0007637474541751527,
+      "pred_moving": 3781,
+      "true_moving": 150
+    },
+    {
+      "points": 25594,
+      "valid_points": 25326,
+      "accuracy": 0.7577193398088921,
+      "miou": 0.36532734670460054,
+      "moving_iou": 0.0,
+      "pred_moving": 3489,
+      "true_moving": 36
+    },
+    {
+      "points": 25591,
+      "valid_points": 25322,
+      "accuracy": 0.734104731063897,
+      "miou": 0.3384954129857604,
+      "moving_iou": 0.006002728512960437,
+      "pred_moving": 3528,
+      "true_moving": 159
+    },
+    {
+      "points": 25733,
+      "valid_points": 25466,
+      "accuracy": 0.762153459514647,
+      "miou": 0.363146764233492,
+      "moving_iou": 0.0029211295034079843,
+      "pred_moving": 2962,
+      "true_moving": 128
+    },
+    {
+      "points": 25849,
+      "valid_points": 25584,
+      "accuracy": 0.754416823014384,
+      "miou": 0.349081633829196,
+      "moving_iou": 0.0057259713701431495,
+      "pred_moving": 2393,
+      "true_moving": 66
+    },
+    {
+      "points": 26288,
+      "valid_points": 26023,
+      "accuracy": 0.7522191907159052,
+      "miou": 0.3391735786345613,
+      "moving_iou": 0.004299226139294927,
+      "pred_moving": 2285,
+      "true_moving": 51
+    },
+    {
+      "points": 26359,
+      "valid_points": 26091,
+      "accuracy": 0.7323214901690238,
+      "miou": 0.34002227275113434,
+      "moving_iou": 0.004100041000410004,
+      "pred_moving": 2395,
+      "true_moving": 54
+    },
+    {
+      "points": 26263,
+      "valid_points": 25997,
+      "accuracy": 0.717928991806747,
+      "miou": 0.34616622092517446,
+      "moving_iou": 0.002109704641350211,
+      "pred_moving": 2812,
+      "true_moving": 38
+    },
+    {
+      "points": 26345,
+      "valid_points": 26084,
+      "accuracy": 0.7523002606962123,
+      "miou": 0.3540365806664421,
+      "moving_iou": 0.0012116316639741518,
+      "pred_moving": 2437,
+      "true_moving": 42
+    },
+    {
+      "points": 26348,
+      "valid_points": 26088,
+      "accuracy": 0.7365838699785342,
+      "miou": 0.3433361694918133,
+      "moving_iou": 0.0020218358269308533,
+      "pred_moving": 2422,
+      "true_moving": 56
+    },
+    {
+      "points": 26386,
+      "valid_points": 26129,
+      "accuracy": 0.7664281067013663,
+      "miou": 0.36874612151546554,
+      "moving_iou": 0.0,
+      "pred_moving": 2284,
+      "true_moving": 0
+    },
+    {
+      "points": 26740,
+      "valid_points": 26483,
+      "accuracy": 0.7480647962844089,
+      "miou": 0.3526798630577713,
+      "moving_iou": 0.0009220839096357768,
+      "pred_moving": 2167,
+      "true_moving": 4
+    },
+    {
+      "points": 26825,
+      "valid_points": 26570,
+      "accuracy": 0.7278133232969515,
+      "miou": 0.3821232546727324,
+      "moving_iou": 0.0,
+      "pred_moving": 1764,
+      "true_moving": 21
+    },
+    {
+      "points": 26861,
+      "valid_points": 26596,
+      "accuracy": 0.7119491652880132,
+      "miou": 0.32456548731396234,
+      "moving_iou": 0.0005089058524173028,
+      "pred_moving": 1940,
+      "true_moving": 26
+    },
+    {
+      "points": 26594,
+      "valid_points": 26327,
+      "accuracy": 0.6975728339727276,
+      "miou": 0.31133663922177124,
+      "moving_iou": 0.0,
+      "pred_moving": 2062,
+      "true_moving": 23
+    },
+    {
+      "points": 26650,
+      "valid_points": 26387,
+      "accuracy": 0.671656497517717,
+      "miou": 0.29076153127528886,
+      "moving_iou": 0.0,
+      "pred_moving": 1903,
+      "true_moving": 32
+    },
+    {
+      "points": 26307,
+      "valid_points": 26028,
+      "accuracy": 0.6544490548639926,
+      "miou": 0.2737471369712068,
+      "moving_iou": 0.0,
+      "pred_moving": 1979,
+      "true_moving": 21
+    }
+  ]
+}

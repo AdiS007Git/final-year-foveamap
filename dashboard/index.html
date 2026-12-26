@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FoveaMap — Foveated LiDAR Semantic Mapping</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>FoveaMap</h1>
+          <p>Foveated 2.5D LiDAR semantic mapping</p>
+        </div>
+      </div>
+      <div class="top-meta">
+        <span class="pill" id="scenePill">Loading replay…</span>
+        <span class="pill accent" id="fpsPill">-- FPS</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card map-card">
+        <div class="map-toolbar">
+          <div class="seg" id="sourceSeg" role="group" aria-label="Prediction or ground truth">
+            <button type="button" data-source="pred" class="active" aria-pressed="true">Prediction</button>
+            <button type="button" data-source="gt" aria-pressed="false">Ground truth</button>
+          </div>
+          <div class="seg" id="layerSeg" role="group" aria-label="Map layer">
+            <button type="button" data-layer="semantic" class="active" aria-pressed="true">Semantic</button>
+            <button type="button" data-layer="height" aria-pressed="false">Elevation</button>
+          </div>
+        </div>
+
+        <div class="map-stage" id="mapStage">
+          <canvas id="map" aria-label="Two-panel foveated semantic map replay"></canvas>
+          <div class="panel-tag left" id="panelLeft">Overview ±100 m</div>
+          <div class="panel-tag right" id="panelRight">Near-field ±10 m</div>
+          <div class="frame-badge"><span id="frameBadge">0 / 0</span></div>
+          <div class="loading" id="loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <span id="loadingText">Loading replay…</span>
+          </div>
+        </div>
+
+        <div class="playback">
+          <button class="btn icon" id="prevBtn" type="button" aria-label="Previous frame">◀</button>
+          <button class="btn play" id="playBtn" type="button" aria-label="Play">▶</button>
+          <button class="btn icon" id="nextBtn" type="button" aria-label="Next frame">▶❙</button>
+          <input id="scrub" type="range" min="0" max="0" value="0" step="1" aria-label="Frame position" />
+          <span class="num frame-count" id="frameCount">0 / 0</span>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="card">
+          <h2>Model summary</h2>
+          <div class="metric-grid">
+            <div class="metric"><span>Point mIoU</span><strong id="miouVal">--</strong></div>
+            <div class="metric"><span>Accuracy</span><strong id="accVal">--</strong></div>
+            <div class="metric"><span>Moving IoU</span><strong id="moveVal">--</strong></div>
+            <div class="metric"><span>Throughput</span><strong id="fpsVal">--</strong></div>
+          </div>
+          <div class="bars" id="bandBars"></div>
+        </section>
+
+        <section class="card">
+          <h2>Frame details</h2>
+          <dl class="facts">
+            <dt>Points</dt><dd class="num" id="fPoints">--</dd>
+            <dt>Moving (pred / true)</dt><dd class="num" id="fMoving">-- / --</dd>
+            <dt>Frame latency</dt><dd class="num" id="fLatency">--</dd>
+            <dt>Near drivable IoU</dt><dd class="num" id="fDrivable">--</dd>
+            <dt>Frame mIoU</dt><dd class="num" id="fMiou">--</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h2>Legend</h2>
+          <div id="legend" class="legend"></div>
+        </section>
+
+        <section class="card note-card">
+          <h2>Foveated grid</h2>
+          <p id="gridNote">Loading grid information…</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <span>Space: play / pause</span>
+      <span>← / →: step frames</span>
+      <span>Drag: pan</span>
+      <span>Wheel: zoom</span>
+      <span>0: reset view</span>
+    </footer>
+  </div>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

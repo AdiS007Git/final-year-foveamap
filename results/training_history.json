@@ -1,0 +1,393 @@
+{
+  "dataset": "nuScenes-mini (liDARseg labels, 8 training / 2 validation scenes)",
+  "train_frames": 323,
+  "val_frames": 81,
+  "parameters": 177193,
+  "class_weights": {
+    "Drivable surface": 0.45343515276908875,
+    "Sidewalk / flat": 0.7505792379379272,
+    "Terrain": 0.833260715007782,
+    "Vegetation": 0.629077136516571,
+    "Manmade / static": 0.5796424150466919,
+    "Barrier / cone": 1.7990853786468506,
+    "Vehicle": 0.7534346580505371,
+    "Person": 2.2014851570129395
+  },
+  "stages": [
+    {
+      "name": "stage1_from_scratch",
+      "description": "10 epochs from random initialization with semantic class-weighted cross-entropy and unweighted moving-object BCE.",
+      "config": {
+        "epochs": 10,
+        "batch_size": 8,
+        "lr": 0.002,
+        "seed": 42,
+        "threads": 4,
+        "train_frames": 323,
+        "val_frames": 81,
+        "parameters": 177193,
+        "class_weights": {
+          "Drivable surface": 0.45343515276908875,
+          "Sidewalk / flat": 0.7505792379379272,
+          "Terrain": 0.833260715007782,
+          "Vegetation": 0.629077136516571,
+          "Manmade / static": 0.5796424150466919,
+          "Barrier / cone": 1.7990853786468506,
+          "Vehicle": 0.7534346580505371,
+          "Person": 2.2014851570129395
+        }
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 1.7944,
+          "seconds": 48.88,
+          "lr": 0.001954,
+          "val": {
+            "loss": 1.2124494196456155,
+            "pixel_miou": 0.16837144381230595,
+            "pixel_accuracy": 0.5780696291742385,
+            "iou_by_class": {
+              "Drivable surface": 0.7427,
+              "Sidewalk / flat": 0.0634,
+              "Terrain": 0.0123,
+              "Vegetation": 0.3267,
+              "Manmade / static": 0.1424,
+              "Barrier / cone": 0.0015,
+              "Vehicle": 0.0579,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.3704,
+          "seconds": 47.1,
+          "lr": 0.001819,
+          "val": {
+            "loss": 1.0295868979560003,
+            "pixel_miou": 0.21603523577419317,
+            "pixel_accuracy": 0.6273511406572603,
+            "iou_by_class": {
+              "Drivable surface": 0.8135,
+              "Sidewalk / flat": 0.0261,
+              "Terrain": 0.2381,
+              "Vegetation": 0.3047,
+              "Manmade / static": 0.3284,
+              "Barrier / cone": 0.0,
+              "Vehicle": 0.0176,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.147,
+          "seconds": 46.97,
+          "lr": 0.001608,
+          "val": {
+            "loss": 0.8833291824953056,
+            "pixel_miou": 0.32530627274101037,
+            "pixel_accuracy": 0.6833107967851043,
+            "iou_by_class": {
+              "Drivable surface": 0.7985,
+              "Sidewalk / flat": 0.1434,
+              "Terrain": 0.4391,
+              "Vegetation": 0.3327,
+              "Manmade / static": 0.3804,
+              "Barrier / cone": 0.0,
+              "Vehicle": 0.5083,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.9881,
+          "seconds": 47.36,
+          "lr": 0.001344,
+          "val": {
+            "loss": 0.7896977986818479,
+            "pixel_miou": 0.3421960163768509,
+            "pixel_accuracy": 0.7006711060215852,
+            "iou_by_class": {
+              "Drivable surface": 0.8236,
+              "Sidewalk / flat": 0.2046,
+              "Terrain": 0.4359,
+              "Vegetation": 0.3747,
+              "Manmade / static": 0.3668,
+              "Barrier / cone": 0.0,
+              "Vehicle": 0.532,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.8862,
+          "seconds": 47.67,
+          "lr": 0.00105,
+          "val": {
+            "loss": 0.7732060352961222,
+            "pixel_miou": 0.35065590751204023,
+            "pixel_accuracy": 0.7042095299072471,
+            "iou_by_class": {
+              "Drivable surface": 0.8154,
+              "Sidewalk / flat": 0.1955,
+              "Terrain": 0.4533,
+              "Vegetation": 0.3464,
+              "Manmade / static": 0.4549,
+              "Barrier / cone": 0.0002,
+              "Vehicle": 0.5395,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.8005,
+          "seconds": 47.93,
+          "lr": 0.000756,
+          "val": {
+            "loss": 0.7100351283579697,
+            "pixel_miou": 0.3483612202373596,
+            "pixel_accuracy": 0.7287188888127938,
+            "iou_by_class": {
+              "Drivable surface": 0.8367,
+              "Sidewalk / flat": 0.2176,
+              "Terrain": 0.2666,
+              "Vegetation": 0.4084,
+              "Manmade / static": 0.4876,
+              "Barrier / cone": 0.0006,
+              "Vehicle": 0.5693,
+              "Person": 0.0
+            }
+          }
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.7566,
+          "seconds": 47.98,
+          "lr": 0.000492,
+          "val": {
+            "loss": 0.6878237268071116,
+            "pixel_miou": 0.3845163125374159,
+            "pixel_accuracy": 0.7415193296690871,
+            "iou_by_class": {
+              "Drivable surface": 0.8211,
+              "Sidewalk / flat": 0.2311,
+              "Terrain": 0.4803,
+              "Vegetation": 0.4351,
+              "Manmade / static": 0.5194,
+              "Barrier / cone": 0.0,
+              "Vehicle": 0.5891,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.7023,
+          "seconds": 48.83,
+          "lr": 0.000281,
+          "val": {
+            "loss": 0.6706400594593566,
+            "pixel_miou": 0.39092520241236617,
+            "pixel_accuracy": 0.750891242175252,
+            "iou_by_class": {
+              "Drivable surface": 0.8367,
+              "Sidewalk / flat": 0.2467,
+              "Terrain": 0.487,
+              "Vegetation": 0.4512,
+              "Manmade / static": 0.5288,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.5769,
+              "Person": 0.0
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6742,
+          "seconds": 48.22,
+          "lr": 0.000146,
+          "val": {
+            "loss": 0.698876373561812,
+            "pixel_miou": 0.3840850763252729,
+            "pixel_accuracy": 0.7408875630638451,
+            "iou_by_class": {
+              "Drivable surface": 0.8226,
+              "Sidewalk / flat": 0.2632,
+              "Terrain": 0.4644,
+              "Vegetation": 0.4414,
+              "Manmade / static": 0.5197,
+              "Barrier / cone": 0.0,
+              "Vehicle": 0.5613,
+              "Person": 0.0002
+            }
+          }
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6579,
+          "seconds": 49.73,
+          "lr": 0.0001,
+          "val": {
+            "loss": 0.6624312960071328,
+            "pixel_miou": 0.3926707765161416,
+            "pixel_accuracy": 0.7576224764507671,
+            "iou_by_class": {
+              "Drivable surface": 0.8418,
+              "Sidewalk / flat": 0.2882,
+              "Terrain": 0.4462,
+              "Vegetation": 0.4196,
+              "Manmade / static": 0.5705,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.5749,
+              "Person": 0.0001
+            }
+          },
+          "saved_best": true
+        }
+      ],
+      "best_epoch": 10,
+      "best_val_pixel_miou": 0.3926707765161416,
+      "total_seconds": 526.1
+    },
+    {
+      "name": "stage2_moving_finetune",
+      "description": "4 epochs fine-tuning from the stage-1 checkpoint with lr=7e-4 and positive-class weighting (pos_weight=8) for moving-object detection. Final checkpoint selected by pixel mIoU + 0.1 * moving IoU.",
+      "config": {
+        "epochs": 4,
+        "batch_size": 8,
+        "lr": 0.0007,
+        "pos_weight": 8.0,
+        "init": "stage-1 checkpoint",
+        "seed": 42,
+        "threads": 4,
+        "train_frames": 323,
+        "val_frames": 81,
+        "parameters": 177193,
+        "class_weights": {
+          "Drivable surface": 0.45343515276908875,
+          "Sidewalk / flat": 0.7505792379379272,
+          "Terrain": 0.833260715007782,
+          "Vegetation": 0.629077136516571,
+          "Manmade / static": 0.5796424150466919,
+          "Barrier / cone": 1.7990853786468506,
+          "Vehicle": 0.7534346580505371,
+          "Person": 2.2014851570129395
+        },
+        "checkpoint": "checkpoints/foveamap_nuscenes.pt"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.793,
+          "seconds": 48.0,
+          "lr": 0.000603,
+          "val": {
+            "loss": 0.7251426997008147,
+            "pixel_miou": 0.38785945207080724,
+            "pixel_accuracy": 0.7409454307613,
+            "pixel_moving_iou": 0.1058050674935012,
+            "iou_by_class": {
+              "Drivable surface": 0.8075,
+              "Sidewalk / flat": 0.2356,
+              "Terrain": 0.5213,
+              "Vegetation": 0.4685,
+              "Manmade / static": 0.5257,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.54,
+              "Person": 0.0041
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7323,
+          "seconds": 51.33,
+          "lr": 0.000368,
+          "val": {
+            "loss": 0.6575626017134867,
+            "pixel_miou": 0.3999389480475696,
+            "pixel_accuracy": 0.7608418316559664,
+            "pixel_moving_iou": 0.11451387812063886,
+            "iou_by_class": {
+              "Drivable surface": 0.8401,
+              "Sidewalk / flat": 0.3097,
+              "Terrain": 0.4622,
+              "Vegetation": 0.4605,
+              "Manmade / static": 0.5723,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.55,
+              "Person": 0.0046
+            }
+          },
+          "saved_best": true
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6839,
+          "seconds": 51.51,
+          "lr": 0.000132,
+          "val": {
+            "loss": 0.6532502895520057,
+            "pixel_miou": 0.39680099635468846,
+            "pixel_accuracy": 0.7610626845196476,
+            "pixel_moving_iou": 0.11653097233101506,
+            "iou_by_class": {
+              "Drivable surface": 0.8421,
+              "Sidewalk / flat": 0.2995,
+              "Terrain": 0.4157,
+              "Vegetation": 0.4515,
+              "Manmade / static": 0.5725,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.5826,
+              "Person": 0.0103
+            }
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6638,
+          "seconds": 51.77,
+          "lr": 3.5e-05,
+          "val": {
+            "loss": 0.6482703774063675,
+            "pixel_miou": 0.4098529343902761,
+            "pixel_accuracy": 0.7672518736657912,
+            "pixel_moving_iou": 0.11667724981065097,
+            "iou_by_class": {
+              "Drivable surface": 0.8407,
+              "Sidewalk / flat": 0.3118,
+              "Terrain": 0.4835,
+              "Vegetation": 0.4774,
+              "Manmade / static": 0.5701,
+              "Barrier / cone": 0.0001,
+              "Vehicle": 0.5811,
+              "Person": 0.0142
+            }
+          },
+          "saved_best": true
+        }
+      ],
+      "best_epoch": 4,
+      "best_val_pixel_miou": 0.4099,
+      "best_val_pixel_moving_iou": 0.11667724981065097,
+      "total_seconds": 222.15
+    }
+  ],
+  "final_checkpoint": "checkpoints/foveamap_nuscenes.pt",
+  "best_epoch": 4,
+  "best_val_pixel_miou": 0.4099,
+  "total_seconds": 748.25
+}
